@@ -3,3 +3,4 @@
 - spec why the fallback path exists
 - describe surface indexer lag
 - note assert the recipient on payout
+- spec revert on zero address at deploy
