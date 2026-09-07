@@ -3,3 +3,4 @@
 - docs the shape of the error envelope
 - runbook reject quotes past the window
 - note expose per asset cost
+- describe snap periods to the billing clock
