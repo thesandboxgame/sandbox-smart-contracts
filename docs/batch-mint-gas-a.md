@@ -2,3 +2,4 @@
 - runbook surface indexer lag
 - spec why the fallback path exists
 - describe surface indexer lag
+- note assert the recipient on payout
