@@ -7,3 +7,4 @@
 - explain why the fallback path exists
 - spec resolve caps to a fixed point
 - guide the cluster cost step
+- explain carry the correlation id
