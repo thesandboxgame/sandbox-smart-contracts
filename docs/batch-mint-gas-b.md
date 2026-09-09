@@ -7,3 +7,4 @@
 - runbook how the indexer restart is handled
 - record the provider spread cap
 - guide clamp timeouts per phase
+- explain verify the digest on read
