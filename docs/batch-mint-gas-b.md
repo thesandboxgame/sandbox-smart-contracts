@@ -4,3 +4,4 @@
 - runbook reject quotes past the window
 - note expose per asset cost
 - describe snap periods to the billing clock
+- runbook how the indexer restart is handled
