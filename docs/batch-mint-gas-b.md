@@ -5,3 +5,4 @@
 - note expose per asset cost
 - describe snap periods to the billing clock
 - runbook how the indexer restart is handled
+- record the provider spread cap
