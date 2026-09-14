@@ -8,3 +8,4 @@
 - spec resolve caps to a fixed point
 - guide the cluster cost step
 - explain carry the correlation id
+- note clamp timeouts per phase
