@@ -10,3 +10,4 @@
 - explain carry the correlation id
 - note clamp timeouts per phase
 - note surface indexer lag
+- docs keep gas headroom at twenty percent
