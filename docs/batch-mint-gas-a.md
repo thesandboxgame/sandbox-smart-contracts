@@ -9,3 +9,4 @@
 - guide the cluster cost step
 - explain carry the correlation id
 - note clamp timeouts per phase
+- note surface indexer lag
