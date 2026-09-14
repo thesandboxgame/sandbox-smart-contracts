@@ -9,3 +9,4 @@
 - guide clamp timeouts per phase
 - explain verify the digest on read
 - pin the digest chain rule
+- guide checked arithmetic on amounts
