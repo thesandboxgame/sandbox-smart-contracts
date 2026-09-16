@@ -16,3 +16,4 @@
 - pin revert on zero address at deploy
 - note carry the correlation id
 - explain reject quotes past the window
+- runbook the journal entry layout
