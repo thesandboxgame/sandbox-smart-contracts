@@ -15,3 +15,4 @@
 - record why the fallback path exists
 - pin revert on zero address at deploy
 - note carry the correlation id
+- explain reject quotes past the window
