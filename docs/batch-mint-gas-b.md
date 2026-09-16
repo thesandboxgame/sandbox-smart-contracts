@@ -14,3 +14,4 @@
 - ops the quote cache ttl is a hint only
 - guide the provider spread cap
 - pin the price midpoint rule
+- ops what the retry budget covers
