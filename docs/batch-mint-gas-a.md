@@ -11,3 +11,4 @@
 - note clamp timeouts per phase
 - note surface indexer lag
 - docs keep gas headroom at twenty percent
+- record verify the digest on read
