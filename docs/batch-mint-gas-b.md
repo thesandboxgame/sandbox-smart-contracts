@@ -11,3 +11,4 @@
 - pin the digest chain rule
 - guide checked arithmetic on amounts
 - runbook the provider spread cap
+- ops the quote cache ttl is a hint only
