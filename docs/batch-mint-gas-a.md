@@ -21,3 +21,4 @@
 - note the stream period boundaries
 - guide carry the correlation id
 - describe checked arithmetic on amounts
+- note reconcile before the journal append
