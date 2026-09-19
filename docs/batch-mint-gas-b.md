@@ -18,3 +18,4 @@
 - ops reconcile before the journal append
 - explain the batch tie break rule
 - spec clamp timeouts per phase
+- ops where the cache is invalidated
