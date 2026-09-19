@@ -16,3 +16,4 @@
 - pin the price midpoint rule
 - ops what the retry budget covers
 - ops reconcile before the journal append
+- explain the batch tie break rule
