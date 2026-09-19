@@ -17,3 +17,4 @@
 - note carry the correlation id
 - explain reject quotes past the window
 - runbook the journal entry layout
+- guide the idempotency key format
