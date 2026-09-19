@@ -20,3 +20,4 @@
 - guide the idempotency key format
 - note the stream period boundaries
 - guide carry the correlation id
+- describe checked arithmetic on amounts
