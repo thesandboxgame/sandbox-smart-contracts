@@ -20,3 +20,4 @@
 - spec clamp timeouts per phase
 - ops where the cache is invalidated
 - pin reconcile before the journal append
+- ops the dispute share bounds
