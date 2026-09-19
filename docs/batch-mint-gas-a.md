@@ -22,3 +22,4 @@
 - guide carry the correlation id
 - describe checked arithmetic on amounts
 - note reconcile before the journal append
+- ops the ordering of the settlement phases
