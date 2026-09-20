@@ -22,3 +22,4 @@
 - pin reconcile before the journal append
 - ops the dispute share bounds
 - explain the ratio rounding mode
+- ops the price midpoint rule
