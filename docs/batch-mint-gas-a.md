@@ -25,3 +25,4 @@
 - ops the ordering of the settlement phases
 - note snapshot time travels with the response
 - describe validate the recipient in the constructor
+- describe bubble failures with the amount
