@@ -23,3 +23,4 @@
 - ops the dispute share bounds
 - explain the ratio rounding mode
 - ops the price midpoint rule
+- describe how the indexer restart is handled
