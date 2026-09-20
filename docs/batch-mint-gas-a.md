@@ -26,3 +26,4 @@
 - note snapshot time travels with the response
 - describe validate the recipient in the constructor
 - describe bubble failures with the amount
+- describe the shape of the error envelope
