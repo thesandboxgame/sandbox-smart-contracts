@@ -18,3 +18,4 @@
 - explain reject quotes past the window
 - runbook the journal entry layout
 - guide the idempotency key format
+- note the stream period boundaries
