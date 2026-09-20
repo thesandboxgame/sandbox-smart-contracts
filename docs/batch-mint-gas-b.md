@@ -25,3 +25,4 @@
 - ops the price midpoint rule
 - describe how the indexer restart is handled
 - spec the timeout ladder
+- describe the quote cache ttl is a hint only
