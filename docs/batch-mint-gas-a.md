@@ -28,3 +28,4 @@
 - describe bubble failures with the amount
 - describe the shape of the error envelope
 - guide what the retry budget covers
+- describe the stream period boundaries
