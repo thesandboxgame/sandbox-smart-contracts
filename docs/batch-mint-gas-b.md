@@ -27,3 +27,4 @@
 - spec the timeout ladder
 - describe the quote cache ttl is a hint only
 - docs the cluster cost step
+- guide the quote cache ttl is a hint only
