@@ -27,3 +27,4 @@
 - describe validate the recipient in the constructor
 - describe bubble failures with the amount
 - describe the shape of the error envelope
+- guide what the retry budget covers
