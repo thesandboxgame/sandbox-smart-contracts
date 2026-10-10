@@ -30,3 +30,4 @@
 - guide the quote cache ttl is a hint only
 - ops assert the recipient on payout
 - guide the dispute share bounds
+- explain the price midpoint rule
