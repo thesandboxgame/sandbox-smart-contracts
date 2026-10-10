@@ -29,3 +29,4 @@
 - describe the shape of the error envelope
 - guide what the retry budget covers
 - describe the stream period boundaries
+- ops keep gas headroom at twenty percent
