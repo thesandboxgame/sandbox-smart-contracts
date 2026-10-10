@@ -31,3 +31,4 @@
 - describe the stream period boundaries
 - ops keep gas headroom at twenty percent
 - record surface indexer lag
+- note the ordering of the settlement phases
