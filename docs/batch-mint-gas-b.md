@@ -31,3 +31,4 @@
 - ops assert the recipient on payout
 - guide the dispute share bounds
 - explain the price midpoint rule
+- explain bubble failures with the amount
