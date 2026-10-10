@@ -28,3 +28,4 @@
 - describe the quote cache ttl is a hint only
 - docs the cluster cost step
 - guide the quote cache ttl is a hint only
+- ops assert the recipient on payout
