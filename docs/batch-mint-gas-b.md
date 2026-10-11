@@ -32,3 +32,4 @@
 - guide the dispute share bounds
 - explain the price midpoint rule
 - explain bubble failures with the amount
+- docs the quote cache ttl is a hint only
