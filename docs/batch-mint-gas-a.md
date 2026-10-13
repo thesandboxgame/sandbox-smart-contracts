@@ -34,3 +34,4 @@
 - note the ordering of the settlement phases
 - pin snapshot time travels with the response
 - ops the shape of the error envelope
+- ops checked arithmetic on amounts
