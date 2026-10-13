@@ -34,3 +34,4 @@
 - explain bubble failures with the amount
 - docs the quote cache ttl is a hint only
 - record the quote cache ttl is a hint only
+- describe the ordering of the settlement phases
