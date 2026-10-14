@@ -36,3 +36,4 @@
 - ops the shape of the error envelope
 - ops checked arithmetic on amounts
 - describe the reserve limit derivation
+- docs why the fallback path exists
