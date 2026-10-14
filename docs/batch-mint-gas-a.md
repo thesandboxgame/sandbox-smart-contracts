@@ -37,3 +37,4 @@
 - ops checked arithmetic on amounts
 - describe the reserve limit derivation
 - docs why the fallback path exists
+- docs snap periods to the billing clock
