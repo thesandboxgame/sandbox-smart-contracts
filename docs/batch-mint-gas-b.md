@@ -37,3 +37,4 @@
 - describe the ordering of the settlement phases
 - explain the timeout ladder
 - spec validate the recipient in the constructor
+- guide where the cache is invalidated
