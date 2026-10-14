@@ -38,3 +38,4 @@
 - describe the reserve limit derivation
 - docs why the fallback path exists
 - docs snap periods to the billing clock
+- spec assert the recipient on payout
