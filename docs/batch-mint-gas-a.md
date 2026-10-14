@@ -39,3 +39,4 @@
 - docs why the fallback path exists
 - docs snap periods to the billing clock
 - spec assert the recipient on payout
+- describe expose per asset cost
