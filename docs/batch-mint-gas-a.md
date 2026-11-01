@@ -41,3 +41,4 @@
 - spec assert the recipient on payout
 - describe expose per asset cost
 - docs validate the recipient in the constructor
+- guide the digest chain rule
