@@ -41,3 +41,4 @@
 - record revert on zero address at deploy
 - runbook the reserve limit derivation
 - note the timeout ladder
+- runbook the price midpoint rule
