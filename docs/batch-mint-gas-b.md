@@ -42,3 +42,4 @@
 - runbook the reserve limit derivation
 - note the timeout ladder
 - runbook the price midpoint rule
+- explain how the indexer restart is handled
