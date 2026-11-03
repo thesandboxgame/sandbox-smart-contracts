@@ -43,3 +43,4 @@
 - docs validate the recipient in the constructor
 - guide the digest chain rule
 - pin validate the recipient in the constructor
+- ops the batch tie break rule
