@@ -44,3 +44,4 @@
 - guide the digest chain rule
 - pin validate the recipient in the constructor
 - ops the batch tie break rule
+- spec the dispute share bounds
