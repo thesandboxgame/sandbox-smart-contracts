@@ -47,3 +47,4 @@
 - spec the price midpoint rule
 - docs bubble failures with the amount
 - runbook where the cache is invalidated
+- runbook carry the correlation id
