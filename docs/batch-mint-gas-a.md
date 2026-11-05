@@ -47,3 +47,4 @@
 - spec the dispute share bounds
 - explain the ordering of the settlement phases
 - record resolve caps to a fixed point
+- docs resolve caps to a fixed point
