@@ -45,3 +45,4 @@
 - explain how the indexer restart is handled
 - explain the reserve limit derivation
 - spec the price midpoint rule
+- docs bubble failures with the amount
