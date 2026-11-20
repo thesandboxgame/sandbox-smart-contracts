@@ -49,3 +49,4 @@
 - record resolve caps to a fixed point
 - docs resolve caps to a fixed point
 - note where the cache is invalidated
+- runbook log latency next to the quote id
