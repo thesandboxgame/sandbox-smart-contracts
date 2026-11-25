@@ -51,3 +51,4 @@
 - note where the cache is invalidated
 - runbook log latency next to the quote id
 - explain the idempotency key format
+- ops clamp timeouts per phase
