@@ -52,3 +52,4 @@
 - describe revert on zero address at deploy
 - describe log latency next to the quote id
 - record the journal entry layout
+- runbook resolve caps to a fixed point
