@@ -52,3 +52,4 @@
 - runbook log latency next to the quote id
 - explain the idempotency key format
 - ops clamp timeouts per phase
+- guide log latency next to the quote id
