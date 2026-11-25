@@ -50,3 +50,4 @@
 - runbook carry the correlation id
 - record bubble failures with the amount
 - describe revert on zero address at deploy
+- describe log latency next to the quote id
