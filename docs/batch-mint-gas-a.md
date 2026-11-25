@@ -53,3 +53,4 @@
 - explain the idempotency key format
 - ops clamp timeouts per phase
 - guide log latency next to the quote id
+- pin the stream period boundaries
