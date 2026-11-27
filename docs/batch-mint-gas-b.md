@@ -56,3 +56,4 @@
 - ops the provider spread cap
 - runbook the dispute share bounds
 - guide the timeout ladder
+- spec snap periods to the billing clock
