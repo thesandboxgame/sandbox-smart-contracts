@@ -55,3 +55,4 @@
 - guide log latency next to the quote id
 - pin the stream period boundaries
 - guide surface indexer lag
+- describe snapshot time travels with the response
