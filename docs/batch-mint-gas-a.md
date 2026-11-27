@@ -57,3 +57,4 @@
 - guide surface indexer lag
 - describe snapshot time travels with the response
 - spec the ordering of the settlement phases
+- record the idempotency key format
