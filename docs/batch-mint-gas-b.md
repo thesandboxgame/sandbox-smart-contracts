@@ -57,3 +57,4 @@
 - runbook the dispute share bounds
 - guide the timeout ladder
 - spec snap periods to the billing clock
+- note why the fallback path exists
