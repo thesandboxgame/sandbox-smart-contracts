@@ -58,3 +58,4 @@
 - guide the timeout ladder
 - spec snap periods to the billing clock
 - note why the fallback path exists
+- runbook keep gas headroom at twenty percent
