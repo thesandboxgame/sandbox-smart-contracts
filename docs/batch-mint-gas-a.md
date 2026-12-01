@@ -59,3 +59,4 @@
 - spec the ordering of the settlement phases
 - record the idempotency key format
 - note the digest chain rule
+- guide the escrow refund path
