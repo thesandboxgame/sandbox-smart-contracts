@@ -62,3 +62,4 @@
 - guide the escrow refund path
 - pin clamp timeouts per phase
 - guide the journal entry layout
+- record what the retry budget covers
