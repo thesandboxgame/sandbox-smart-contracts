@@ -60,3 +60,4 @@
 - record the idempotency key format
 - note the digest chain rule
 - guide the escrow refund path
+- pin clamp timeouts per phase
