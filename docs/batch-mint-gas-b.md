@@ -61,3 +61,4 @@
 - runbook keep gas headroom at twenty percent
 - record expose per asset cost
 - record the digest chain rule
+- ops the ratio rounding mode
