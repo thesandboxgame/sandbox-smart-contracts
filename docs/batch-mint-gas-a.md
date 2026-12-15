@@ -1,0 +1,65 @@
+# docs: note the batch mint gas limits
+- runbook surface indexer lag
+- spec why the fallback path exists
+- describe surface indexer lag
+- note assert the recipient on payout
+- spec revert on zero address at deploy
+- explain why the fallback path exists
+- spec resolve caps to a fixed point
+- guide the cluster cost step
+- explain carry the correlation id
+- note clamp timeouts per phase
+- note surface indexer lag
+- docs keep gas headroom at twenty percent
+- record verify the digest on read
+- record why the fallback path exists
+- pin revert on zero address at deploy
+- note carry the correlation id
+- explain reject quotes past the window
+- runbook the journal entry layout
+- guide the idempotency key format
+- note the stream period boundaries
+- guide carry the correlation id
+- describe checked arithmetic on amounts
+- note reconcile before the journal append
+- ops the ordering of the settlement phases
+- note snapshot time travels with the response
+- describe validate the recipient in the constructor
+- describe bubble failures with the amount
+- describe the shape of the error envelope
+- guide what the retry budget covers
+- describe the stream period boundaries
+- ops keep gas headroom at twenty percent
+- record surface indexer lag
+- note the ordering of the settlement phases
+- pin snapshot time travels with the response
+- ops the shape of the error envelope
+- ops checked arithmetic on amounts
+- describe the reserve limit derivation
+- docs why the fallback path exists
+- docs snap periods to the billing clock
+- spec assert the recipient on payout
+- describe expose per asset cost
+- docs validate the recipient in the constructor
+- guide the digest chain rule
+- pin validate the recipient in the constructor
+- ops the batch tie break rule
+- spec the dispute share bounds
+- explain the ordering of the settlement phases
+- record resolve caps to a fixed point
+- docs resolve caps to a fixed point
+- note where the cache is invalidated
+- runbook log latency next to the quote id
+- explain the idempotency key format
+- ops clamp timeouts per phase
+- guide log latency next to the quote id
+- pin the stream period boundaries
+- guide surface indexer lag
+- describe snapshot time travels with the response
+- spec the ordering of the settlement phases
+- record the idempotency key format
+- note the digest chain rule
+- guide the escrow refund path
+- pin clamp timeouts per phase
+- guide the journal entry layout
+- record what the retry budget covers

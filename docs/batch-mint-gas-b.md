@@ -1,0 +1,64 @@
+# docs: note the batch mint gas limits notes
+- record the timeout ladder
+- docs the shape of the error envelope
+- runbook reject quotes past the window
+- note expose per asset cost
+- describe snap periods to the billing clock
+- runbook how the indexer restart is handled
+- record the provider spread cap
+- guide clamp timeouts per phase
+- explain verify the digest on read
+- pin the digest chain rule
+- guide checked arithmetic on amounts
+- runbook the provider spread cap
+- ops the quote cache ttl is a hint only
+- guide the provider spread cap
+- pin the price midpoint rule
+- ops what the retry budget covers
+- ops reconcile before the journal append
+- explain the batch tie break rule
+- spec clamp timeouts per phase
+- ops where the cache is invalidated
+- pin reconcile before the journal append
+- ops the dispute share bounds
+- explain the ratio rounding mode
+- ops the price midpoint rule
+- describe how the indexer restart is handled
+- spec the timeout ladder
+- describe the quote cache ttl is a hint only
+- docs the cluster cost step
+- guide the quote cache ttl is a hint only
+- ops assert the recipient on payout
+- guide the dispute share bounds
+- explain the price midpoint rule
+- explain bubble failures with the amount
+- docs the quote cache ttl is a hint only
+- record the quote cache ttl is a hint only
+- describe the ordering of the settlement phases
+- explain the timeout ladder
+- spec validate the recipient in the constructor
+- guide where the cache is invalidated
+- record revert on zero address at deploy
+- runbook the reserve limit derivation
+- note the timeout ladder
+- runbook the price midpoint rule
+- explain how the indexer restart is handled
+- explain the reserve limit derivation
+- spec the price midpoint rule
+- docs bubble failures with the amount
+- runbook where the cache is invalidated
+- runbook carry the correlation id
+- record bubble failures with the amount
+- describe revert on zero address at deploy
+- describe log latency next to the quote id
+- record the journal entry layout
+- runbook resolve caps to a fixed point
+- ops the provider spread cap
+- runbook the dispute share bounds
+- guide the timeout ladder
+- spec snap periods to the billing clock
+- note why the fallback path exists
+- runbook keep gas headroom at twenty percent
+- record expose per asset cost
+- record the digest chain rule
+- ops the ratio rounding mode
