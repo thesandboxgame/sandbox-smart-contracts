@@ -13,6 +13,9 @@ runs:
         cache: 'yarn'
 
     - name: Installing dependencies
+      # Cold installs of the full workspace can exceed the default 2 GiB heap.
+      env:
+        NODE_OPTIONS: --max-old-space-size=4096
       run: yarn install --frozen-lockfile
       shell: bash
 
