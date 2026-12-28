@@ -3392,6 +3392,28 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@sandbox-smart-contracts/sand@workspace:packages/sand":
+  version: 0.0.0-use.local
+  resolution: "@sandbox-smart-contracts/sand@workspace:packages/sand"
+  dependencies:
+    "@nomicfoundation/hardhat-chai-matchers": ^2.0.2
+    "@nomicfoundation/hardhat-ethers": ^3.0.5
+    "@nomicfoundation/hardhat-network-helpers": ^1.0.10
+    "@openzeppelin/contracts": 5.2.0
+    "@openzeppelin/contracts-upgradeable": 5.2.0
+    "@openzeppelin/upgrades-core": ^1.32.3
+    chai: ^4.3.10
+    eth-gas-reporter: ^0.2.25
+    ethers: ^6.12.1
+    hardhat: ^2.22.4
+    hardhat-gas-reporter: ^1.0.9
+    prettier: ^3.1.1
+    prettier-plugin-solidity: ^1.2.0
+    solhint: ^4.0.0
+    solidity-coverage: ^0.8.5
+  languageName: unknown
+  linkType: soft
+
 "@sandbox-smart-contracts/sandbox-forwarder@1.0.0, @sandbox-smart-contracts/sandbox-forwarder@workspace:packages/sandbox-forwarder":
   version: 0.0.0-use.local
   resolution: "@sandbox-smart-contracts/sandbox-forwarder@workspace:packages/sandbox-forwarder"
