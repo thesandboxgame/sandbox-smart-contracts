@@ -1,0 +1,14 @@
+{
+  "TimelockController": {
+    "creationHash": "0x0579d28952e391c8e15b2c5dac184c23145cca5734d3edc731835e4ddbeb2791",
+    "runtimeTemplateHash": "0xbb710e90f590574bd74c036cbf6cba212a95886bfe7d0dd788bf44474b091b5b"
+  },
+  "ProxyAdmin": {
+    "creationHash": "0x9d76760fc9f1c3d57ae31c0ccc50c2650d657c4ef2d41be651c1aca175b982e4",
+    "runtimeTemplateHash": "0x99b3e3eddbec248eade1c0f0f26a9f26c77d0b6dbc13ae2ee6a50d4f3413072e"
+  },
+  "TransparentUpgradeableProxy": {
+    "creationHash": "0x58b6dd6cd130502908f40df80204b543559a08a1fcd550e95e37d9822d103ec3",
+    "runtimeTemplateHash": "0x988391eb6d99a3f47c6e05c4a6d4287526d9573d11172378575af0e5f6487053"
+  }
+}

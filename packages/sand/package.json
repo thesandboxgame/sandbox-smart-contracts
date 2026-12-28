@@ -1,0 +1,34 @@
+{
+  "name": "@sandbox-smart-contracts/sand",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Ethereum SAND token, migration and issuance",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test --network hardhat && node scripts/check-build.js",
+    "coverage": "hardhat coverage",
+    "lint": "solhint --max-warnings 0 'contracts/**/*.sol'",
+    "format": "prettier --check 'contracts/**/*.sol' 'test/**/*.js' hardhat.config.js 'scripts/*.{js,mjs}'",
+    "verify:land": "node scripts/verify-land.mjs",
+    "gas": "REPORT_GAS=true hardhat test --network hardhat"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.2.0",
+    "@openzeppelin/contracts-upgradeable": "5.2.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.2",
+    "@nomicfoundation/hardhat-ethers": "^3.0.5",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.10",
+    "@openzeppelin/upgrades-core": "^1.32.3",
+    "chai": "^4.3.10",
+    "eth-gas-reporter": "^0.2.25",
+    "ethers": "^6.12.1",
+    "hardhat": "^2.22.4",
+    "hardhat-gas-reporter": "^1.0.9",
+    "prettier": "^3.1.1",
+    "prettier-plugin-solidity": "^1.2.0",
+    "solhint": "^4.0.0",
+    "solidity-coverage": "^0.8.5"
+  }
+}

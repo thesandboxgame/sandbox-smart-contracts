@@ -1,0 +1,171 @@
+{
+  "solcVersion": "0.8.26",
+  "storage": [
+    {
+      "label": "migrator",
+      "offset": 0,
+      "slot": "0",
+      "type": "t_contract(SandMigrator)7603",
+      "contract": "Sand",
+      "src": "contracts/Sand.sol:15"
+    },
+    {
+      "label": "mintController",
+      "offset": 0,
+      "slot": "1",
+      "type": "t_contract(SandMintController)8000",
+      "contract": "Sand",
+      "src": "contracts/Sand.sol:17"
+    },
+    {
+      "label": "programmeWallet",
+      "offset": 0,
+      "slot": "2",
+      "type": "t_address",
+      "contract": "Sand",
+      "src": "contracts/Sand.sol:19"
+    },
+    {
+      "label": "totalMigrated",
+      "offset": 0,
+      "slot": "3",
+      "type": "t_uint256",
+      "contract": "Sand",
+      "src": "contracts/Sand.sol:21"
+    },
+    {
+      "label": "totalIssued",
+      "offset": 0,
+      "slot": "4",
+      "type": "t_uint256",
+      "contract": "Sand",
+      "src": "contracts/Sand.sol:23"
+    },
+    {
+      "label": "totalBurned",
+      "offset": 0,
+      "slot": "5",
+      "type": "t_uint256",
+      "contract": "Sand",
+      "src": "contracts/Sand.sol:25"
+    }
+  ],
+  "types": {
+    "t_address": {
+      "label": "address",
+      "numberOfBytes": "20"
+    },
+    "t_contract(SandMigrator)7603": {
+      "label": "contract SandMigrator",
+      "numberOfBytes": "20"
+    },
+    "t_contract(SandMintController)8000": {
+      "label": "contract SandMintController",
+      "numberOfBytes": "20"
+    },
+    "t_uint256": {
+      "label": "uint256",
+      "numberOfBytes": "32"
+    },
+    "t_mapping(t_address,t_uint256)": {
+      "label": "mapping(address => uint256)"
+    },
+    "t_bytes32": {
+      "label": "bytes32"
+    },
+    "t_string_storage": {
+      "label": "string"
+    },
+    "t_mapping(t_address,t_mapping(t_address,t_uint256))": {
+      "label": "mapping(address => mapping(address => uint256))"
+    },
+    "t_uint64": {
+      "label": "uint64"
+    },
+    "t_bool": {
+      "label": "bool"
+    }
+  },
+  "namespaces": {
+    "erc7201:openzeppelin.storage.Nonces": [
+      {
+        "contract": "NoncesUpgradeable",
+        "label": "_nonces",
+        "type": "t_mapping(t_address,t_uint256)",
+        "src": "@openzeppelin/contracts-upgradeable/utils/NoncesUpgradeable.sol:17"
+      }
+    ],
+    "erc7201:openzeppelin.storage.EIP712": [
+      {
+        "contract": "EIP712Upgradeable",
+        "label": "_hashedName",
+        "type": "t_bytes32",
+        "src": "@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol:39"
+      },
+      {
+        "contract": "EIP712Upgradeable",
+        "label": "_hashedVersion",
+        "type": "t_bytes32",
+        "src": "@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol:41"
+      },
+      {
+        "contract": "EIP712Upgradeable",
+        "label": "_name",
+        "type": "t_string_storage",
+        "src": "@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol:43"
+      },
+      {
+        "contract": "EIP712Upgradeable",
+        "label": "_version",
+        "type": "t_string_storage",
+        "src": "@openzeppelin/contracts-upgradeable/utils/cryptography/EIP712Upgradeable.sol:44"
+      }
+    ],
+    "erc7201:openzeppelin.storage.ERC20": [
+      {
+        "contract": "ERC20Upgradeable",
+        "label": "_balances",
+        "type": "t_mapping(t_address,t_uint256)",
+        "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:33"
+      },
+      {
+        "contract": "ERC20Upgradeable",
+        "label": "_allowances",
+        "type": "t_mapping(t_address,t_mapping(t_address,t_uint256))",
+        "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:35"
+      },
+      {
+        "contract": "ERC20Upgradeable",
+        "label": "_totalSupply",
+        "type": "t_uint256",
+        "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:37"
+      },
+      {
+        "contract": "ERC20Upgradeable",
+        "label": "_name",
+        "type": "t_string_storage",
+        "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:39"
+      },
+      {
+        "contract": "ERC20Upgradeable",
+        "label": "_symbol",
+        "type": "t_string_storage",
+        "src": "@openzeppelin/contracts-upgradeable/token/ERC20/ERC20Upgradeable.sol:40"
+      }
+    ],
+    "erc7201:openzeppelin.storage.Initializable": [
+      {
+        "contract": "Initializable",
+        "label": "_initialized",
+        "type": "t_uint64",
+        "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:69"
+      },
+      {
+        "contract": "Initializable",
+        "label": "_initializing",
+        "type": "t_bool",
+        "src": "@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol:73"
+      }
+    ]
+  }
+}
