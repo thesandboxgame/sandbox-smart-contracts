@@ -26,7 +26,7 @@ The review covered the initial draft based on `cef77fc29`. The fixes below passe
 
 ## Verification after fixes
 
-The suite grew from 26 to 42 passing tests. Formatting, lint, gas reporting, runtime size, compiled NatSpec and upgrade checks passed. Coverage reported 100% of statements, branches, functions and lines in the authored production Solidity, excluding mocks and dependencies. See [local commands](README.md). Local tests do not establish live exit availability.
+The initial review expanded the suite from 26 to 42 passing tests. A follow-up test brings the total to 43 and checks Polygon SAND’s immutable operator, live configuration snapshot and bridge endpoints offline. Formatting, lint, gas reporting, runtime size, compiled NatSpec and upgrade checks passed. Coverage reported 100% of statements, branches, functions and lines in the authored production Solidity, excluding mocks and dependencies. See [local commands](README.md). Local tests do not establish live exit availability.
 
 The read-only check confirmed Ethereum LAND V4, Polygon LAND V3, both V2 tunnels and metadata registries against deployment records. [Verifier tests](test/VerifyLand.test.js) simulate implementation, code, peer, role and block changes. The live checks used the following blocks.
 
